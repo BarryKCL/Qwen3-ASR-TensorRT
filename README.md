@@ -1,1 +1,23 @@
-# Qwen3-ASR-TensorRT
+# Export onnx model
+
+```bash 
+    bash run.sh
+```
+
+# Export trt model
+
+```bash 
+    python3 build_trt_engines.py
+```
+
+# onnx Decode
+
+```bash
+    bash decode.sh
+```
+
+# C++ Reference
+ - https://github.com/k2-fsa/sherpa-onnx
+
+# Acknowledgements
+ - Thanks to the QwenLM team. A large portion of the code is from https://github.com/QwenLM/Qwen3-ASR
